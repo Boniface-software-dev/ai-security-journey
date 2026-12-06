@@ -40,4 +40,3 @@ ai-security-journey/
 ├── reports/    # Security assessments and findings
 ├── README.md
 └── requirements.txt
-OEF
